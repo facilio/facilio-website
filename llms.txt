@@ -1,0 +1,114 @@
+# Facilio
+
+> Facilio pairs a unified facilities management software suite (Connected CMMS, Connected Buildings, Connected Refrigeration) with AI agents, including Helpdesk AI for tenant requests.
+
+## Facilio
+
+- [Facilio](https://facilio.com/)
+- [Book a demo](https://facilio.com/demo/)
+
+## Products
+
+- [Connected CMMS](https://facilio.com/facilio/cmms/)
+- [Connected Buildings](https://facilio.com/facilio/buildings/)
+- [Connected Refrigeration](https://facilio.com/facilio/refrigeration/)
+- [Helpdesk AI](https://facilio.com/helpdesk-ai/)
+
+## Helpdesk AI
+
+- [Intake agent](https://facilio.com/intake/)
+- [Dispatcher agent](https://facilio.com/dispatch/)
+- [Work Coordinator agent](https://facilio.com/work-coordinator/)
+- [Feedback & CSAT agent](https://facilio.com/feedback/)
+- [Test and improve](https://facilio.com/improve/)
+- [Channels](https://facilio.com/channels/)
+- [Talk to the live agent](https://facilio.com/talk/)
+
+## Platform
+
+- [AI Studio](https://facilio.com/facilio/ai-studio/)
+- [Build](https://facilio.com/facilio/build/)
+- [Atom](https://facilio.com/facilio/atom/)
+- [Facilio MCP](https://facilio.com/facilio/mcp/)
+- [Integrations](https://facilio.com/facilio/integrations/)
+
+## Customers
+
+- [Customer stories](https://facilio.com/case-study/)
+- [Global real estate leader: How a global real estate leader is taking 100+ days a year of contract checking off its teams using Facilio's Contracts Validator](https://facilio.com/case-study/global-real-estate-leader-contract-validation/)
+- [Leading Australian office owner: How a leading Australian office owner stopped AUD 1.36M in wrong supplier invoices with Facilio's AP Processing Agent](https://facilio.com/case-study/australian-office-owner-invoice-validation/)
+- [Leading Australian property funds manager: How a leading Australian property funds manager got 800+ hours of invoice checking back with Facilio's AP Processing Agent](https://facilio.com/case-study/australian-property-funds-manager/)
+- [Musanadah: How Musanadah Unified 150+ Sites Onto One Digital FM Platform](https://facilio.com/case-study/musanadah/)
+- [Purdue University Fort Wayne: How Purdue University replaced a 16-year legacy CMMS and Unified FM Across 3M Sq.Ft.](https://facilio.com/case-study/purdue-university-fort-wayne/)
+- [Breck School: How Breck School Replaced 20 Years of Informal Campus FM with a Connected CMMS](https://facilio.com/case-study/breck-school/)
+- [Leading UAE FM service provider: How a 40-year FM provider rebuilt its operating model for AI-run operations](https://facilio.com/case-study/helpdesk-ai-uae/)
+- [Leading UK FM service provider: How a Leading UK FM Service Provider Made FM Compliance Visible, Auditable, and Real-Time with Facilio](https://facilio.com/case-study/integrated-estate-management/)
+- [US healthcare FM specialist: How a US Healthcare FM Specialist Went from Spreadsheets to Compliance-Ready FM in 46 Days](https://facilio.com/case-study/us-integrated-healthcare-fm-provider/)
+- [Leading US FM service provider: A Leading US FM Provider's Path to Unified Vendor and Billing Control across 1,700+ Sites](https://facilio.com/case-study/leading-us-fm-service-provider/)
+- [Leading US health care system: How a US Health Care System Standardized Clinical Engineering Across 70 Sites with Facilio](https://facilio.com/case-study/us-healthcare-leader/)
+- [Berkeley: How Berkeley Accelerated 2× Faster Client Onboarding with Connected CMMS](https://facilio.com/case-study/berkeley/)
+- [Leading US supermarket chain: How a Leading Supermarket Chain Achieved End-To-End Compliance and Operational Efficiency Across 25+ Stores](https://facilio.com/case-study/leading-retail-chain/)
+- [Skeens: How Skeens Eliminated 100% of Manual Contractor Check-ins and Unified Operations](https://facilio.com/case-study/skeens/)
+- [CFS: CFS's Journey to Real-Time Visibility and Operational Excellence in 4 months](https://facilio.com/case-study/cfs/)
+- [Kingsmede: How Kingsmede unifies operations, boosts compliance, and strengthens finance across 30 buildings](https://facilio.com/case-study/kingsmede/)
+- [Limbach: How Limbach transformed building performance using Facilio's connected buildings](https://facilio.com/case-study/limbach/)
+- [Fortes Education: Dubai's Top Schools Achieve Breakthrough in O&M Efficiency with Facilio](https://facilio.com/case-study/fortes-education/)
+- [Q3: UK Facilities management Leader Boosts Service Quality with Connected CMMS](https://facilio.com/case-study/q3/)
+- [Tuten Labs: How Tuten Labs Leverages Facilio to Digitize & Automate O&M across 10,000 Large Format Retail Stores](https://facilio.com/case-study/tuten-labs/)
+- [CIT Ltd: CIT Ltd Ensures Compliance-Ready Status in Only 2 Weeks with Facilio](https://facilio.com/case-study/cit/)
+- [Renowned Melbourne university: How Melbourne's renowned university reduced energy costs to fast-track their sustainability goals using Facilio](https://facilio.com/case-study/campus/)
+- [Dubai World Trade Centre: How Dubai World Trade Center Leverages Facilio to Achieve End-to-End Digital Transformation](https://facilio.com/case-study/dwtc/)
+- [ICD Brookfield Place: ICD Brookfield Place redefines property operations by unifying disparate building systems data](https://facilio.com/case-study/connected-skyscraper/)
+- [Investa: Investa, Australia's leading CRE, manages 20,000 vendor contacts and streamlines O&M using Connected CMMS](https://facilio.com/case-study/investa/)
+- [Al Tayer: AlTayer, UAE's largest conglomerate, uses Connected CMMS to manage 1500+ tenants](https://facilio.com/case-study/al-tayer/)
+- [Quality FM: How Quality FM automated property operations at scale for frictionless customer experience](https://facilio.com/case-study/quality-fm/)
+- [Green Optima: Green Optima grew their business by 25% within 2 months of partnering with Facilio](https://facilio.com/case-study/green-optima/)
+
+## Company
+
+- [About Facilio](https://facilio.com/about/)
+
+## Legal
+
+- [Privacy Policy](https://facilio.com/privacy-policy/)
+- [Cookie Policy](https://facilio.com/cookie-policy/)
+- [Terms of Use](https://facilio.com/terms-of-service/)
+
+## Connected CMMS
+
+- [Work Order Completion Validator](https://facilio.com/facilio/cmms/completion-validator/)
+- [Preventive Maintenance](https://facilio.com/facilio/cmms/preventive-maintenance/)
+- [Reports & Dashboards](https://facilio.com/facilio/cmms/reports-dashboards/)
+- [Service Management](https://facilio.com/facilio/cmms/service-management/)
+- [Work Order Management](https://facilio.com/facilio/cmms/work-orders/)
+- [Vendor Management](https://facilio.com/facilio/cmms/vendor-management/)
+- [Field Service Management](https://facilio.com/facilio/cmms/field-service/)
+- [Asset Management](https://facilio.com/facilio/cmms/asset-management/)
+- [Inspections](https://facilio.com/facilio/cmms/inspections/)
+- [Visitor Management](https://facilio.com/facilio/cmms/visitor-management/)
+- [Mobile CMMS](https://facilio.com/facilio/cmms/mobile-cmms/)
+- [Inventory Management](https://facilio.com/facilio/cmms/inventory/)
+- [Workplace Management](https://facilio.com/facilio/cmms/workplace/)
+
+## Connected Buildings
+
+- [Energy Benchmarking](https://facilio.com/facilio/buildings/energy-benchmarking/)
+- [Cloud-based Optimization](https://facilio.com/facilio/buildings/cloud-optimization/)
+- [Energy Analytics & BI](https://facilio.com/facilio/buildings/energy-analytics/)
+- [Fault Detection & Diagnostics](https://facilio.com/facilio/buildings/fault-detection/)
+
+## Connected Refrigeration
+
+- [Refrigerant Compliance](https://facilio.com/facilio/refrigeration/refrigerant-compliance/)
+- [Remote Multi-Site Monitoring](https://facilio.com/facilio/refrigeration/remote-monitoring/)
+- [Automatic Leak Detection](https://facilio.com/facilio/refrigeration/leak-detection/)
+- [Refrigeration Energy Optimization](https://facilio.com/facilio/refrigeration/energy-optimization/)
+
+## Industries
+
+- [FM service providers](https://facilio.com/facilio/industries/fm-services/)
+- [Commercial portfolios](https://facilio.com/facilio/industries/commercial-portfolios/)
+- [Retail](https://facilio.com/facilio/industries/retail/)
+- [Healthcare](https://facilio.com/facilio/industries/healthcare/)
+- [Education](https://facilio.com/facilio/industries/education/)
+- [Corporate](https://facilio.com/facilio/industries/corporate/)
