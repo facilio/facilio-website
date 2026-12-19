@@ -87,7 +87,7 @@ a:[["$","dialog",null,{"className":"lb","id":"lb","aria-label":"Preview","childr
 b:["$","$L2d",null,{}]
 c:["$","$L2e",null,{}]
 d:["$","$L2f",null,{}]
-e:["$","$L30",null,{"src":"https://static.facilio.com/virtual-sdr/v3/embed.js","strategy":"lazyOnload"}]
+e:["$","$L30",null,{"src":"https://static.facilio.com/virtual-sdr/v4/embed.js","strategy":"lazyOnload"}]
 10:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L29",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 13:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L29",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 15:["$","$1","c",{"children":["$L31",[["$","link","0",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L32",null,{"children":["$","$33",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]]}]
