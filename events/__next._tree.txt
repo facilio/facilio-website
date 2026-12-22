@@ -5,7 +5,7 @@
 :HL["/facilio-website/_next/static/chunks/1hkb5i91mbd9e.css","style"]
 :HL["/facilio-website/_next/static/chunks/012nqefn7pcg5.css","style"]
 :HL["/facilio-website/_next/static/chunks/0zrgl3-1nwohn.css","style"]
-:HL["/facilio-website/_next/static/chunks/209cyuve7psof.css","style"]
+:HL["/facilio-website/_next/static/chunks/155t0g70ddav0.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..600&family=Roboto:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+Arabic:wght@400..600&family=Noto+Sans+Devanagari:wght@400..600&display=swap","style"]
 :HL["/facilio-website/assets/brand/facilio-logo.svg","image"]
 :HL["/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","style"]
@@ -15,4 +15,4 @@
 :HL["/facilio-website/assets/facilio/events-hall.webp","image",{"imageSrcSet":"/facilio-website/r/assets/facilio/events-hall-640.webp 640w, /facilio-website/r/assets/facilio/events-hall-1024.webp 1024w, /facilio-website/r/assets/facilio/events-hall-1600.webp 1600w, /facilio-website/assets/facilio/events-hall.webp 2400w","imageSizes":"100vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"events","h":64,"c":"$Q2"}]]
-0:{"b":"2n6GSWxdmO7bM2iW5jV2C","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"7Pu9icdo7SViIYJPc3yhS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
