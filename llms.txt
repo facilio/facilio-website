@@ -32,6 +32,13 @@
 - [Facilio MCP](https://facilio.com/facilio/mcp/)
 - [Integrations](https://facilio.com/facilio/integrations/)
 
+## Company
+
+- [Contact us](https://facilio.com/contact/)
+- [Partners](https://facilio.com/partners/)
+- [Events](https://facilio.com/events/)
+- [About Facilio](https://facilio.com/about/)
+
 ## Customers
 
 - [Customer stories](https://facilio.com/case-study/)
@@ -63,10 +70,6 @@
 - [Al Tayer: AlTayer, UAE's largest conglomerate, uses Connected CMMS to manage 1500+ tenants](https://facilio.com/case-study/al-tayer/)
 - [Quality FM: How Quality FM automated property operations at scale for frictionless customer experience](https://facilio.com/case-study/quality-fm/)
 - [Green Optima: Green Optima grew their business by 25% within 2 months of partnering with Facilio](https://facilio.com/case-study/green-optima/)
-
-## Company
-
-- [About Facilio](https://facilio.com/about/)
 
 ## Legal
 

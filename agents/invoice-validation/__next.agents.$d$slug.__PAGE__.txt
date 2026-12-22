@@ -1,33 +1,34 @@
 2:"$Sreact.fragment"
 3:"/facilio-website/_next/static/chunks/1fhb_d2qh-lrq.js"
-4:"/facilio-website/_next/static/chunks/0fu01bp8j3cql.js"
-5:"/facilio-website/_next/static/chunks/3iog_1t_ug0zi.js"
-6:I[39756,["$3","$4","$5"],"default"]
-7:I[37457,["$3","$4","$5"],"default"]
-e:I[22016,["$3","$4","$5"],""]
-f:I[97367,["$3","$4","$5"],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:"ViewportBoundary"
-14:I[97367,["$3","$4","$5"],"$13"]
-15:"MetadataBoundary"
-16:I[97367,["$3","$4","$5"],"$15"]
-17:I[27201,["$3","$4","$5"],"IconMark"]
+4:"/facilio-website/_next/static/chunks/1t_gxtw737xnk.js"
+5:"/facilio-website/_next/static/chunks/0ye9l__d-f-yx.js"
+6:"/facilio-website/_next/static/chunks/2-dqexc9ty92s.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:I[22016,["$3","$4","$5","$6"],""]
+10:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+18:I[27201,["$3","$4","$5","$6"],"IconMark"]
 :HL["/facilio-website/assets/facilio/ops-invoice.webp","image",{"imageSrcSet":"/facilio-website/r/assets/facilio/ops-invoice-640.webp 640w, /facilio-website/assets/facilio/ops-invoice.webp 1024w","imageSizes":"100vw","fetchPriority":"high"}]
 :HL["/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","style"]
 :HL["/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","style"]
-9:X
-9:C
 a:X
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"dp pg-picture","children":["$","section",null,{"className":"tih pic-hero","aria-labelledby":"soon-h","children":[["$","div",null,{"className":"tih-top","children":[["$","div",null,{"children":["$undefined",["$","h1",null,{"id":"soon-h","className":"tih-h up","style":{"--d":".04s"},"children":"Invoice validation agent"}],["$","p",null,{"className":"tih-p up","style":{"--d":".06s"},"children":"Checks every invoice against your rules before you pay."}]]}],["$","div",null,{"className":"tih-r","children":["$","div",null,{"className":"tih-cta up","style":{"--d":".08s"},"children":[["$","$Le",null,{"href":"/demo/","className":"btn btn-pr btn-lg","children":"Book a demo"}],["$","$Le",null,{"href":"/helpdesk-ai/","className":"btn btn-quiet btn-lg","children":"See Helpdesk AI"}]]}]}]]}],["$","div",null,{"className":"pic-art","children":[["$","img",null,{"src":"/facilio-website/assets/facilio/ops-invoice.webp","srcSet":"/facilio-website/r/assets/facilio/ops-invoice-640.webp 640w, /facilio-website/assets/facilio/ops-invoice.webp 1024w","sizes":"100vw","alt":"","fetchPriority":"high"}],["$","div",null,{"className":"pic-note","children":[["$","p",null,{"className":"pic-big","children":"Coming soon."}],["$","p",null,{"className":"pic-small","children":"The full page for this agent is on its way. Book a demo to see it working now."}]]}]]}]]}]}],[["$","link","0",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","precedence":"next"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
-b:[["children",{"s":{"n":"slug","t":"d","k":"invoice-validation","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
-1:[["children",{"s":"agents","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Invoice validation agent | Facilio"}],["$","meta","1",{"name":"description","content":"Checks every invoice against your rules before you pay. Coming soon to Facilio; book a demo to see it working now."}],["$","meta","2",{"name":"application-name","content":"Facilio"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://facilio.com/agents/invoice-validation/"}],["$","meta","5",{"property":"og:title","content":"Invoice validation agent | Facilio"}],["$","meta","6",{"property":"og:description","content":"Checks every invoice against your rules before you pay. Coming soon to Facilio; book a demo to see it working now."}],["$","meta","7",{"property":"og:url","content":"https://facilio.com/agents/invoice-validation/"}],["$","meta","8",{"property":"og:site_name","content":"Facilio"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:image","content":"https://facilio.com/og/facilio.jpg"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Invoice validation agent | Facilio"}],["$","meta","16",{"name":"twitter:description","content":"Checks every invoice against your rules before you pay. Coming soon to Facilio; book a demo to see it working now."}],["$","meta","17",{"name":"twitter:image","content":"https://facilio.com/og/facilio.jpg"}],["$","link","18",{"rel":"icon","href":"/facilio-website/assets/helpdesk-icon.svg"}],["$","$L17","19",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"qbI3ePjWaf4edc_UsQtqS"}
-11:null
-1a:true
-a:300
 a:C
-19:0
-c:"$undefined"
-8:"$undefined"
-18:"$undefined"
-12:"$undefined"
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"dp pg-picture","children":["$","section",null,{"className":"tih pic-hero","aria-labelledby":"soon-h","children":[["$","div",null,{"className":"tih-top","children":[["$","div",null,{"children":["$undefined",["$","h1",null,{"id":"soon-h","className":"tih-h up","style":{"--d":".04s"},"children":"Invoice validation agent"}],["$","p",null,{"className":"tih-p up","style":{"--d":".06s"},"children":"Checks every invoice against your rules before you pay."}]]}],["$","div",null,{"className":"tih-r","children":["$","div",null,{"className":"tih-cta up","style":{"--d":".08s"},"children":[["$","$Lf",null,{"href":"/demo/","className":"btn btn-pr btn-lg","children":"Book a demo"}],["$","$Lf",null,{"href":"/helpdesk-ai/","className":"btn btn-quiet btn-lg","children":"See Helpdesk AI"}]]}]}]]}],["$","div",null,{"className":"pic-art","children":[["$","img",null,{"src":"/facilio-website/assets/facilio/ops-invoice.webp","srcSet":"/facilio-website/r/assets/facilio/ops-invoice-640.webp 640w, /facilio-website/assets/facilio/ops-invoice.webp 1024w","sizes":"100vw","alt":"","fetchPriority":"high"}],["$","div",null,{"className":"pic-note","children":[["$","p",null,{"className":"pic-big","children":"Coming soon."}],["$","p",null,{"className":"pic-small","children":"The full page for this agent is on its way. Book a demo to see it working now."}]]}]]}]]}]}],[["$","link","0",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","precedence":"next"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"invoice-validation","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"agents","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Invoice validation agent | Facilio"}],["$","meta","1",{"name":"description","content":"Checks every invoice against your rules before you pay. Coming soon to Facilio; book a demo to see it working now."}],["$","meta","2",{"name":"application-name","content":"Facilio"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://facilio.com/agents/invoice-validation/"}],["$","meta","5",{"property":"og:title","content":"Invoice validation agent | Facilio"}],["$","meta","6",{"property":"og:description","content":"Checks every invoice against your rules before you pay. Coming soon to Facilio; book a demo to see it working now."}],["$","meta","7",{"property":"og:url","content":"https://facilio.com/agents/invoice-validation/"}],["$","meta","8",{"property":"og:site_name","content":"Facilio"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:image","content":"https://facilio.com/og/facilio.jpg"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Invoice validation agent | Facilio"}],["$","meta","16",{"name":"twitter:description","content":"Checks every invoice against your rules before you pay. Coming soon to Facilio; book a demo to see it working now."}],["$","meta","17",{"name":"twitter:image","content":"https://facilio.com/og/facilio.jpg"}],["$","link","18",{"rel":"icon","href":"/facilio-website/assets/helpdesk-icon.svg"}],["$","$L18","19",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"fpODRtBN3XHxZMVC4Bu9v"}
+12:null
+1b:true
+b:300
+b:C
+1a:0
+d:"$undefined"
+9:"$undefined"
+19:"$undefined"
+13:"$undefined"

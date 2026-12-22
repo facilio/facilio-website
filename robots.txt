@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
-Disallow: /facilio-website/helpdesk/
+Disallow: /helpdesk/
 
 Sitemap: https://facilio.com/sitemap.xml
