@@ -79,7 +79,7 @@ a:["$","footer",null,{"className":"foot sf","children":["$","div",null,{"classNa
 b:[["$","dialog",null,{"className":"lb","id":"lb","aria-label":"Preview","children":[" ",["$","button",null,{"type":"button","className":"x","aria-label":"Close","children":["$","svg",null,{"viewBox":"0 0 20 20","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","children":["$","path",null,{"d":"M5 5l10 10M15 5 5 15"}]}]}]," ",["$","div",null,{"className":"body"}]," ",["$","p",null,{"className":"cap"}]," "]}],["$","$L25",null,{}]]
 c:["$","$L26",null,{}]
 d:["$","$L27",null,{}]
-e:["$","$L28",null,{"src":"https://static.facilio.com/virtual-sdr/v5/embed.js","strategy":"afterInteractive"}]
+e:["$","$L28",null,{"src":"https://static.facilio.com/virtual-sdr/v6/embed.js","strategy":"afterInteractive"}]
 21:["$","li","Newsroom",{"children":["$","a",null,{"href":"https://facilio.com/newsroom/","children":"Newsroom"}]}]
 22:["$","li","Events",{"children":["$","$L17",null,{"href":"/events/","children":"Events"}]}]
 23:["$","div","Company",{"children":[["$","b",null,{"children":"Company"}],["$","ul",null,{"children":[["$","li","About",{"children":["$","$L17",null,{"href":"/about/","children":"About"}]}],["$","li","Careers",{"children":["$","a",null,{"href":"https://facilio.com/careers/","children":"Careers"}]}],["$","li","Partners",{"children":["$","$L17",null,{"href":"/partners/","children":"Partners"}]}],["$","li","Contact",{"children":["$","$L17",null,{"href":"/contact/","children":"Contact"}]}]]}]]}]
