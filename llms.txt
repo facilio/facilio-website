@@ -1,6 +1,12 @@
 # Facilio
 
-> Facilio pairs a unified facilities management software suite (Connected CMMS, Connected Buildings, Connected Refrigeration) with AI agents, including Helpdesk AI for tenant requests.
+> Facilio is the agentic AI platform for facilities management. AI agents do the everyday work, on a connected CMMS that already holds the assets, work orders and building data. People approve what matters.
+
+- Products: Connected CMMS, Connected Buildings, Connected Refrigeration and Helpdesk AI, on one platform.
+- Helpdesk AI agents: Intake answers requests on phone, WhatsApp, web chat and email; Dispatcher recommends a technician; Work Coordinator follows up until the job is closed; Feedback & CSAT asks the tenant how it went.
+- Who uses it: FM service providers, Commercial portfolios, Retail, Healthcare, Education, Corporate, Data centers.
+- Recognition: Leader in the 2025 Verdantix Green Quadrant for commercial CMMS.
+- Hosting regions: United States, United Kingdom, Australia, UAE and Saudi Arabia.
 
 ## Facilio
 
@@ -13,16 +19,16 @@
 - [Platform overview](https://facilio.com/platform-overview/)
 - [AI Studio](https://facilio.com/facilio/ai-studio/)
 - [Build](https://facilio.com/facilio/build/)
-- [Atom](https://facilio.com/product/atom-ai-assistants/)
+- [Atom](https://facilio.com/product/atom-ai-assistants/): Ask Atom about your sites, vendors, contracts, work orders and assets in plain chat. It does daily tasks and asks you to confirm important changes.
 - [Facilio MCP](https://facilio.com/ai-suite/mcp/)
-- [Integrations](https://facilio.com/cmms-integrations/)
+- [Integrations](https://facilio.com/cmms-integrations/): Facilio syncs both ways with your CMMS, ERP and building controls, without rip-and-replace: connected apps, on-premise systems and an API.
 
 ## Products
 
-- [Connected CMMS](https://facilio.com/product/cmms-software/)
-- [Connected Buildings](https://facilio.com/product/connected-buildings/)
-- [Connected Refrigeration](https://facilio.com/product/connected-refrigeration/)
-- [Helpdesk AI](https://facilio.com/helpdesk-ai/)
+- [Connected CMMS](https://facilio.com/product/cmms-software/): The AI CMMS your agents run on. AI in every module fills forms from documents, suggests plans and technicians, and checks completion photos.
+- [Connected Buildings](https://facilio.com/product/connected-buildings/): Live building data from 17 device protocols, machine-learning anomaly alarms and work orders raised from flagged events, across your portfolio.
+- [Connected Refrigeration](https://facilio.com/product/connected-refrigeration/): Connect the refrigeration controllers you already run, catch faults with machine-learning alarms and keep refrigerant leak records ready for audit.
+- [Helpdesk AI](https://facilio.com/helpdesk-ai/): Helpdesk AI answers every tenant request on every channel, sends a qualified technician and chases the job to close. Your team handles the exceptions.
 - [Facility management software](https://facilio.com/product/facility-management-software/)
 - [CAFM software](https://facilio.com/product/cafm-software/)
 - [Property maintenance software](https://facilio.com/product/property-maintenance-software/)
@@ -41,10 +47,10 @@
 
 - [Intake agent](https://facilio.com/helpdesk-ai/service-intake/)
 - [Dispatcher agent](https://facilio.com/helpdesk-ai/dispatch/)
-- [Work Coordinator agent](https://facilio.com/helpdesk-ai/vendor-coordination/)
-- [Feedback & CSAT agent](https://facilio.com/feedback/)
-- [Test and improve](https://facilio.com/improve/)
-- [Channels](https://facilio.com/channels/)
+- [Work Coordinator agent](https://facilio.com/helpdesk-ai/vendor-coordination/): Once a job is assigned, the agent sends it to the vendor or technician, confirms the visit, chases when they go quiet and collects the signed sheet.
+- [Feedback & CSAT agent](https://facilio.com/feedback/): When a job closes, the Feedback & CSAT agent asks the tenant how it went on WhatsApp, email or a call, and hands a low score to an escalation owner.
+- [Test and improve](https://facilio.com/improve/): Try your agent in the browser, let Atom call it as any caller in any language, and grade every conversation on the metrics you pick.
+- [Channels](https://facilio.com/channels/): Phone calls, WhatsApp, web chat, web calls and email all land in Helpdesk AI, answered day or night in the language your tenants speak.
 - [Talk to the live agent](https://facilio.com/talk/)
 
 ## Company
@@ -99,7 +105,7 @@
 
 ## Connected CMMS
 
-- [Work Order Completion Validator](https://facilio.com/facilio/cmms/completion-validator/)
+- [Work Order Completion Validator](https://facilio.com/facilio/cmms/completion-validator/): AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app.
 - [Preventive Maintenance](https://facilio.com/product/preventive-maintenance-software/)
 - [Reports & Dashboards](https://facilio.com/cmms-reports-and-dashboards/)
 - [Service Management](https://facilio.com/product/service-request-software/)
@@ -146,7 +152,7 @@
 - [FM service providers](https://facilio.com/industry/facility-management-services/)
 - [Commercial portfolios](https://facilio.com/industry/commercial-portfolios/)
 - [Retail](https://facilio.com/industry/retail/)
-- [Healthcare](https://facilio.com/industry/healthcare/)
+- [Healthcare](https://facilio.com/industry/healthcare/): One AI-first platform for work orders, compliance, vendors and medical equipment across hospital networks, for FM, biomed and HTM teams.
 - [Education](https://facilio.com/industry/education/)
 - [Corporate](https://facilio.com/industry/corporate-facilities/)
 - [Data centers](https://facilio.com/industry/data-centers/)
