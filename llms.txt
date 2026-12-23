@@ -8,6 +8,15 @@
 - [Pricing](https://facilio.com/pricing/)
 - [Book a demo](https://facilio.com/request-demo/)
 
+## Platform
+
+- [Platform overview](https://facilio.com/platform-overview/)
+- [AI Studio](https://facilio.com/facilio/ai-studio/)
+- [Build](https://facilio.com/facilio/build/)
+- [Atom](https://facilio.com/product/atom-ai-assistants/)
+- [Facilio MCP](https://facilio.com/ai-suite/mcp/)
+- [Integrations](https://facilio.com/cmms-integrations/)
+
 ## Products
 
 - [Connected CMMS](https://facilio.com/product/cmms-software/)
@@ -37,14 +46,6 @@
 - [Test and improve](https://facilio.com/improve/)
 - [Channels](https://facilio.com/channels/)
 - [Talk to the live agent](https://facilio.com/talk/)
-
-## Platform
-
-- [AI Studio](https://facilio.com/facilio/ai-studio/)
-- [Build](https://facilio.com/facilio/build/)
-- [Atom](https://facilio.com/product/atom-ai-assistants/)
-- [Facilio MCP](https://facilio.com/ai-suite/mcp/)
-- [Integrations](https://facilio.com/cmms-integrations/)
 
 ## Company
 
