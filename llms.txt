@@ -50,6 +50,7 @@
 
 - [Security](https://facilio.com/security/)
 - [Contact us](https://facilio.com/contact/)
+- [Ask Facilio AI](https://facilio.com/ask/)
 - [Partners](https://facilio.com/partners/)
 - [Events](https://facilio.com/events/)
 - [About Facilio](https://facilio.com/about/)

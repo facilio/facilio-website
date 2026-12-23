@@ -11,12 +11,12 @@
 :HL["/facilio-website/_next/static/chunks/42og2nd5nm1q0.css","style"]
 :HL["/facilio-website/_next/static/chunks/1z2-4763zf01c.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..600&family=Roboto:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+Arabic:wght@400..600&family=Noto+Sans+Devanagari:wght@400..600&display=swap","style"]
-:HL["/facilio-website/assets/brand/facilio-logo.svg","image"]
+:HL["https://static.facilio.com/website-assets/facilio-logo-24c05f31c4.svg","image"]
 :HL["/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","style"]
 :HL["/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","style"]
-:HL["/facilio-website/assets/facilio/status-mj.webp","image",{"imageSrcSet":"/facilio-website/r/assets/facilio/status-mj-640.webp 640w, /facilio-website/r/assets/facilio/status-mj-1024.webp 1024w, /facilio-website/r/assets/facilio/status-mj-1600.webp 1600w, /facilio-website/assets/facilio/status-mj.webp 1680w","imageSizes":"100vw","fetchPriority":"high"}]
-:HL["/facilio-website/assets/brand/facilio-logo-white.svg","image"]
+:HL["https://static.facilio.com/website-assets/status-mj-a08eda59ac.webp","image",{"imageSrcSet":"https://static.facilio.com/website-assets/status-mj-640-e78ef332be.webp 640w, https://static.facilio.com/website-assets/status-mj-1024-0fc96d7756.webp 1024w, https://static.facilio.com/website-assets/status-mj-1600-33dec5c14b.webp 1600w, https://static.facilio.com/website-assets/status-mj-a08eda59ac.webp 1680w","imageSizes":"100vw","fetchPriority":"high"}]
+:HL["https://static.facilio.com/website-assets/facilio-logo-white-e09c9fd2ff.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"data-centers","s":[]},"h":65600,"c":"$Q3"}]]
 1:[["children",{"s":"industry","h":131072,"c":"$Q2"}]]
-0:{"b":"vOQey9Ojh916J8M2zUd0P","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"NK8lAePKBekh7oo6eChP5","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
