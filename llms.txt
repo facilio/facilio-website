@@ -126,6 +126,20 @@
 - [Automatic Leak Detection](https://facilio.com/product/refrigerant-leak-compliance/)
 - [Refrigeration Energy Optimization](https://facilio.com/product/refrigeration-optimization/)
 
+## AI agents
+
+- [Maintenance agents](https://facilio.com/ai-agents/maintenance/)
+- [Predictive maintenance agent](https://facilio.com/ai-agents/predictive-maintenance/)
+- [Preventive maintenance agent](https://facilio.com/ai-agents/preventive-maintenance/)
+- [Planning and scheduling agent](https://facilio.com/ai-agents/maintenance-planning/)
+- [Reliability engineering agent](https://facilio.com/ai-agents/reliability/)
+- [Work orders agents](https://facilio.com/ai-agents/work-order-management/)
+- [Work order lifecycle agent](https://facilio.com/ai-agents/work-orders/)
+- [Field execution agent](https://facilio.com/ai-agents/field-execution/)
+- [Work quality agent](https://facilio.com/ai-agents/work-quality/)
+- [Closure verification agent](https://facilio.com/ai-agents/work-quality/closure-verification/)
+- [Service report reading agent](https://facilio.com/ai-agents/work-quality/service-reports/)
+
 ## Industries
 
 - [FM service providers](https://facilio.com/industry/facility-management-services/)
@@ -135,3 +149,19 @@
 - [Education](https://facilio.com/industry/education/)
 - [Corporate](https://facilio.com/industry/corporate-facilities/)
 - [Data centers](https://facilio.com/industry/data-centers/)
+
+## Events
+
+- [FM Mixer at The Gherkin, London](https://facilio.com/events/futureproof-fm-mixer-2025/)
+- [Iftar Gathering, Dubai](https://facilio.com/events/facilio-iftar-gathering-2025-dubai/)
+- [Iftar Gathering, Riyadh](https://facilio.com/events/facilio-iftar-gathering-2025-ksa/)
+- [Growth & Gourmet breakfast, London](https://facilio.com/events/futureproof-fmsp-london/)
+- [Growth & Gourmet dinner, Minneapolis](https://facilio.com/events/futureproof-fm-minneapolis/)
+- [Preparing for the AIM Act, Minneapolis](https://facilio.com/events/futureproof-refcomp-minneapolis/)
+- [Preparing for the AIM Act, New York](https://facilio.com/events/futureproof-refcomp-newyork/)
+- [Nexus Night, Riyadh](https://facilio.com/events/futureproof-fm-ksa/)
+- [Modern campus mixer, Dubai](https://facilio.com/events/futureproof-edu-dubai/)
+- [Growth & Gourmet dinner, Abu Dhabi](https://facilio.com/events/futureproof-fmsp-abudhabi/)
+- [Nexus Night, Abu Dhabi](https://facilio.com/events/futureproof-fm-abudhabi/)
+- [Growth & Gourmet dinner, Riyadh](https://facilio.com/events/futureproof-fmsp-ksa/)
+- [Sailing through Silos, Nashville](https://facilio.com/events/sailing-through-silos-nashville/)
