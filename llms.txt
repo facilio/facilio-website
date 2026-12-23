@@ -5,20 +5,34 @@
 ## Facilio
 
 - [Facilio](https://facilio.com/)
-- [Book a demo](https://facilio.com/demo/)
+- [Pricing](https://facilio.com/pricing/)
+- [Book a demo](https://facilio.com/request-demo/)
 
 ## Products
 
-- [Connected CMMS](https://facilio.com/facilio/cmms/)
-- [Connected Buildings](https://facilio.com/facilio/buildings/)
-- [Connected Refrigeration](https://facilio.com/facilio/refrigeration/)
+- [Connected CMMS](https://facilio.com/product/cmms-software/)
+- [Connected Buildings](https://facilio.com/product/connected-buildings/)
+- [Connected Refrigeration](https://facilio.com/product/connected-refrigeration/)
 - [Helpdesk AI](https://facilio.com/helpdesk-ai/)
+- [Facility management software](https://facilio.com/product/facility-management-software/)
+- [CAFM software](https://facilio.com/product/cafm-software/)
+- [Property maintenance software](https://facilio.com/product/property-maintenance-software/)
+- [Building maintenance software](https://facilio.com/product/building-maintenance-software/)
+- [QR code asset tracking](https://facilio.com/product/qrcode-asset-tracking-software/)
+- [Predictive maintenance software](https://facilio.com/product/predictive-maintenance-software/)
+- [Permit to work software](https://facilio.com/product/permit-to-work-software/)
+- [Capital planning software](https://facilio.com/product/facility-capital-planning-software/)
+- [Reactive maintenance software](https://facilio.com/product/reactive-maintenance-software/)
+- [Procurement automation software](https://facilio.com/product/procurement-automation-software/)
+- [CMMS workflow automation](https://facilio.com/product/cmms-workflow-automation/)
+- [Service management software](https://facilio.com/product/service-management-software/)
+- [Stakeholder engagement](https://facilio.com/connected-people/)
 
 ## Helpdesk AI
 
-- [Intake agent](https://facilio.com/intake/)
-- [Dispatcher agent](https://facilio.com/dispatch/)
-- [Work Coordinator agent](https://facilio.com/work-coordinator/)
+- [Intake agent](https://facilio.com/helpdesk-ai/service-intake/)
+- [Dispatcher agent](https://facilio.com/helpdesk-ai/dispatch/)
+- [Work Coordinator agent](https://facilio.com/helpdesk-ai/vendor-coordination/)
 - [Feedback & CSAT agent](https://facilio.com/feedback/)
 - [Test and improve](https://facilio.com/improve/)
 - [Channels](https://facilio.com/channels/)
@@ -28,12 +42,13 @@
 
 - [AI Studio](https://facilio.com/facilio/ai-studio/)
 - [Build](https://facilio.com/facilio/build/)
-- [Atom](https://facilio.com/facilio/atom/)
-- [Facilio MCP](https://facilio.com/facilio/mcp/)
-- [Integrations](https://facilio.com/facilio/integrations/)
+- [Atom](https://facilio.com/product/atom-ai-assistants/)
+- [Facilio MCP](https://facilio.com/ai-suite/mcp/)
+- [Integrations](https://facilio.com/cmms-integrations/)
 
 ## Company
 
+- [Security](https://facilio.com/security/)
 - [Contact us](https://facilio.com/contact/)
 - [Partners](https://facilio.com/partners/)
 - [Events](https://facilio.com/events/)
@@ -70,6 +85,9 @@
 - [Al Tayer: AlTayer, UAE's largest conglomerate, uses Connected CMMS to manage 1500+ tenants](https://facilio.com/case-study/al-tayer/)
 - [Quality FM: How Quality FM automated property operations at scale for frictionless customer experience](https://facilio.com/case-study/quality-fm/)
 - [Green Optima: Green Optima grew their business by 25% within 2 months of partnering with Facilio](https://facilio.com/case-study/green-optima/)
+- [Al Fajer: How Al Fajer FM improved Workforce Productivity by 13% within 6 months of digitizing operations.](https://facilio.com/case-study/al-fajer/)
+- [PD7 Technology: How PD7 connected buildings and eliminated 80% of breakdowns within 8 months of adopting Facilio?](https://facilio.com/case-study/pd7-technology/)
+- [Global telecom leader: How a global telecom leader automated utility spend management for revenue recovery](https://facilio.com/case-study/utility-expense-management/)
 
 ## Legal
 
@@ -80,38 +98,39 @@
 ## Connected CMMS
 
 - [Work Order Completion Validator](https://facilio.com/facilio/cmms/completion-validator/)
-- [Preventive Maintenance](https://facilio.com/facilio/cmms/preventive-maintenance/)
-- [Reports & Dashboards](https://facilio.com/facilio/cmms/reports-dashboards/)
-- [Service Management](https://facilio.com/facilio/cmms/service-management/)
-- [Work Order Management](https://facilio.com/facilio/cmms/work-orders/)
-- [Vendor Management](https://facilio.com/facilio/cmms/vendor-management/)
-- [Field Service Management](https://facilio.com/facilio/cmms/field-service/)
-- [Asset Management](https://facilio.com/facilio/cmms/asset-management/)
-- [Inspections](https://facilio.com/facilio/cmms/inspections/)
-- [Visitor Management](https://facilio.com/facilio/cmms/visitor-management/)
-- [Mobile CMMS](https://facilio.com/facilio/cmms/mobile-cmms/)
-- [Inventory Management](https://facilio.com/facilio/cmms/inventory/)
-- [Workplace Management](https://facilio.com/facilio/cmms/workplace/)
+- [Preventive Maintenance](https://facilio.com/product/preventive-maintenance-software/)
+- [Reports & Dashboards](https://facilio.com/cmms-reports-and-dashboards/)
+- [Service Management](https://facilio.com/product/service-request-software/)
+- [Work Order Management](https://facilio.com/product/work-order-software/)
+- [Vendor Management](https://facilio.com/product/vendor-management-software/)
+- [Field Service Management](https://facilio.com/product/field-service-management-software/)
+- [Asset Management](https://facilio.com/product/enterprise-asset-management-software/)
+- [Inspections](https://facilio.com/product/inspection-management-software/)
+- [Visitor Management](https://facilio.com/product/visitor-management-software/)
+- [Mobile CMMS](https://facilio.com/product/mobile-cmms-app/)
+- [Inventory Management](https://facilio.com/product/parts-inventory-management-software/)
+- [Workplace Management](https://facilio.com/product/workplace-management-software/)
 
 ## Connected Buildings
 
-- [Energy Benchmarking](https://facilio.com/facilio/buildings/energy-benchmarking/)
-- [Cloud-based Optimization](https://facilio.com/facilio/buildings/cloud-optimization/)
-- [Energy Analytics & BI](https://facilio.com/facilio/buildings/energy-analytics/)
-- [Fault Detection & Diagnostics](https://facilio.com/facilio/buildings/fault-detection/)
+- [Energy Benchmarking](https://facilio.com/product/energy-management-software/)
+- [Cloud-based Optimization](https://facilio.com/product/energy-optimization/)
+- [Energy Analytics & BI](https://facilio.com/product/energy-analytics/)
+- [Fault Detection & Diagnostics](https://facilio.com/product/fault-detection-diagnostics/)
 
 ## Connected Refrigeration
 
-- [Refrigerant Compliance](https://facilio.com/facilio/refrigeration/refrigerant-compliance/)
-- [Remote Multi-Site Monitoring](https://facilio.com/facilio/refrigeration/remote-monitoring/)
-- [Automatic Leak Detection](https://facilio.com/facilio/refrigeration/leak-detection/)
-- [Refrigeration Energy Optimization](https://facilio.com/facilio/refrigeration/energy-optimization/)
+- [Refrigerant Compliance](https://facilio.com/product/refrigeration-compliance/)
+- [Remote Multi-Site Monitoring](https://facilio.com/product/refrigeration-monitoring/)
+- [Automatic Leak Detection](https://facilio.com/product/refrigerant-leak-compliance/)
+- [Refrigeration Energy Optimization](https://facilio.com/product/refrigeration-optimization/)
 
 ## Industries
 
-- [FM service providers](https://facilio.com/facilio/industries/fm-services/)
-- [Commercial portfolios](https://facilio.com/facilio/industries/commercial-portfolios/)
-- [Retail](https://facilio.com/facilio/industries/retail/)
-- [Healthcare](https://facilio.com/facilio/industries/healthcare/)
-- [Education](https://facilio.com/facilio/industries/education/)
-- [Corporate](https://facilio.com/facilio/industries/corporate/)
+- [FM service providers](https://facilio.com/industry/facility-management-services/)
+- [Commercial portfolios](https://facilio.com/industry/commercial-portfolios/)
+- [Retail](https://facilio.com/industry/retail/)
+- [Healthcare](https://facilio.com/industry/healthcare/)
+- [Education](https://facilio.com/industry/education/)
+- [Corporate](https://facilio.com/industry/corporate-facilities/)
+- [Data centers](https://facilio.com/industry/data-centers/)

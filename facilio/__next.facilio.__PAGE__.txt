@@ -1,8 +1,8 @@
 2:"$Sreact.fragment"
-3:"/facilio-website/_next/static/chunks/1fhb_d2qh-lrq.js"
-4:"/facilio-website/_next/static/chunks/1t_gxtw737xnk.js"
-5:"/facilio-website/_next/static/chunks/2nzb5fjuzimxj.js"
-6:"/facilio-website/_next/static/chunks/0xb3o4vc90z83.js"
+3:"/facilio-website/_next/static/chunks/3aehmmn5m77nn.js"
+4:"/facilio-website/_next/static/chunks/35v1eovxyj164.js"
+5:"/facilio-website/_next/static/chunks/06wqwt8f2agrf.js"
+6:"/facilio-website/_next/static/chunks/3gxzicd131_4j.js"
 7:I[39756,["$3","$4","$5","$6"],"default"]
 8:I[37457,["$3","$4","$5","$6"],"default"]
 d:I[22016,["$3","$4","$5","$6"],""]
@@ -18,7 +18,7 @@ a:C
 b:X
 c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","meta",null,{"httpEquiv":"refresh","content":"0;url=/facilio-website/"}],["$","main",null,{"className":"sec","style":{"minHeight":"40vh"},"children":["$","p",null,{"children":["The Facilio home has moved to ",["$","$Ld",null,{"href":"/","children":"the home page"}],"."]}]}]],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$b"}}]]
 1:[["children",{"s":"facilio","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Facilio"}],["$","meta","1",{"name":"description","content":"Helpdesk AI answers every tenant request on every channel, sends a qualified technician, chases vendors and technicians to a closed job and checks the tenant is happy. Your team handles the exceptions."}],["$","meta","2",{"name":"application-name","content":"Facilio"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://facilio.com/"}],["$","link","5",{"rel":"icon","href":"/facilio-website/assets/helpdesk-icon.svg"}],["$","$L16","6",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"7Pu9icdo7SViIYJPc3yhS"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Facilio"}],["$","meta","1",{"name":"description","content":"Helpdesk AI answers every tenant request on every channel, sends a qualified technician, chases vendors and technicians to a closed job and checks the tenant is happy. Your team handles the exceptions."}],["$","meta","2",{"name":"application-name","content":"Facilio"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://facilio.com/"}],["$","link","5",{"rel":"icon","href":"/facilio-website/assets/helpdesk-icon.svg"}],["$","$L16","6",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"vOQey9Ojh916J8M2zUd0P"}
 10:null
 19:true
 b:300

@@ -1,10 +1,10 @@
-:HL["/facilio-website/_next/static/chunks/2rnpab2vmwxkr.css","style"]
+:HL["/facilio-website/_next/static/chunks/1u4y33coj9e4m.css","style"]
 :HL["/facilio-website/_next/static/chunks/3lo-58hi3om0-.css","style"]
 :HL["/facilio-website/_next/static/chunks/1wfb1bmxzn2q-.css","style"]
 :HL["/facilio-website/_next/static/chunks/3niirot_lv97h.css","style"]
-:HL["/facilio-website/_next/static/chunks/1hkb5i91mbd9e.css","style"]
-:HL["/facilio-website/_next/static/chunks/0zrgl3-1nwohn.css","style"]
-:HL["/facilio-website/_next/static/chunks/04h7x1vwag4yo.css","style"]
+:HL["/facilio-website/_next/static/chunks/3blyqbvrm7swj.css","style"]
+:HL["/facilio-website/_next/static/chunks/323_tfhgtnjfq.css","style"]
+:HL["/facilio-website/_next/static/chunks/0ibh6i5k6thre.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..600&family=Roboto:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+Arabic:wght@400..600&family=Noto+Sans+Devanagari:wght@400..600&display=swap","style"]
 :HL["/facilio-website/assets/brand/facilio-logo.svg","image"]
 :HL["/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","style"]
@@ -15,4 +15,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"al-tayer","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"case-study","h":131136,"c":"$Q2"}]]
-0:{"b":"7Pu9icdo7SViIYJPc3yhS","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"vOQey9Ojh916J8M2zUd0P","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
