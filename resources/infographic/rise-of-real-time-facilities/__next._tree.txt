@@ -1,4 +1,4 @@
-:HL["/facilio-website/_next/static/chunks/3qpi8e3jgw732.css","style"]
+:HL["/facilio-website/_next/static/chunks/3rf0kpf4yd6a2.css","style"]
 :HL["/facilio-website/_next/static/chunks/3c-b4cj38kmom.css","style"]
 :HL["/facilio-website/_next/static/chunks/1a0obqnnotryz.css","style"]
 :HL["/facilio-website/_next/static/chunks/0-_t_70b7xhzb.css","style"]
@@ -18,4 +18,4 @@
 3:[["children",{"s":"rise-of-real-time-facilities","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"infographic","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"resources","h":64,"c":"$Q2"}]]
-0:{"b":"Bn1WFn2daum4yvvT3GTfk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"lse6WTeyGxR9zyrAY3GFX","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
