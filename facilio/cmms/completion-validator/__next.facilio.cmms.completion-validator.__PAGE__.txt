@@ -1,16 +1,16 @@
 2:"$Sreact.fragment"
-3:"/facilio-website/_next/static/chunks/18-h8r1dx8a-s.js"
-4:"/facilio-website/_next/static/chunks/3sgbom4lmapqd.js"
+3:"/facilio-website/_next/static/chunks/16gtjzqrynnm2.js"
+4:"/facilio-website/_next/static/chunks/0rbor6u1d57m0.js"
 5:"/facilio-website/_next/static/chunks/2bxxmkcdeb97q.js"
-6:"/facilio-website/_next/static/chunks/0iumjbat7h_uy.js"
-7:"/facilio-website/_next/static/chunks/3vssu8d86jwxn.js"
+6:"/facilio-website/_next/static/chunks/3a49xqyqjceb1.js"
+7:"/facilio-website/_next/static/chunks/1k2ucs0b3dmux.js"
 8:"/facilio-website/_next/static/chunks/40nsuspmsrgt6.js"
 9:I[39756,["$3","$4","$5","$6","$7","$8"],"default"]
 a:I[37457,["$3","$4","$5","$6","$7","$8"],"default"]
-13:"/facilio-website/_next/static/chunks/3v274y35lxhas.js"
-14:"/facilio-website/_next/static/chunks/00tyys9843700.js"
+13:"/facilio-website/_next/static/chunks/3tywd342ts_sq.js"
+14:"/facilio-website/_next/static/chunks/0y2z3ftphmn3n.js"
 15:I[48359,["$3","$4","$5","$6","$7","$8","$13","$14"],"FhHeaderScroll"]
-16:I[22016,["$3","$4","$5","$6","$7","$8","$13","$14"],""]
+16:I[11708,["$3","$4","$5","$6","$7","$8","$13","$14"],"default"]
 30:"ViewportBoundary"
 31:I[97367,["$3","$4","$5","$6","$7","$8"],"$30"]
 32:"MetadataBoundary"
@@ -26,7 +26,7 @@ d:X
 10:[["children",{"s":"completion-validator","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@11","v":"$c","s":"$d"},"c":"$Q12"}]]
 e:[["children",{"s":"cmms","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@f","v":"$c","s":"$d"},"c":"$Q10"}]]
 1:[["children",{"s":"facilio","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L31",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}]]}],["$","$L33",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$34",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Work Order Completion Validator · AI photo checks | Facilio"}],["$","meta","1",{"name":"description","content":"AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app."}],["$","meta","2",{"name":"application-name","content":"Facilio"}],["$","link","3",{"rel":"canonical","href":"https://facilio.com/facilio/cmms/completion-validator/"}],["$","meta","4",{"property":"og:title","content":"Work Order Completion Validator · AI photo checks | Facilio"}],["$","meta","5",{"property":"og:description","content":"AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app."}],["$","meta","6",{"property":"og:url","content":"https://facilio.com/facilio/cmms/completion-validator/"}],["$","meta","7",{"property":"og:site_name","content":"Facilio"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://facilio.com/og/cmms.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Work Order Completion Validator · AI photo checks | Facilio"}],["$","meta","15",{"name":"twitter:description","content":"AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app."}],["$","meta","16",{"name":"twitter:image","content":"https://facilio.com/og/cmms.jpg"}],["$","link","17",{"rel":"icon","href":"/facilio-website/assets/helpdesk-icon.svg"}],["$","$L35","18",{}]]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$d"}},"a":"$@37","u":"$@38","b":"RICzM19EWrzPPy7zvG-8L"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L31",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}]]}],["$","$L33",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$34",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Work Order Completion Validator · AI photo checks | Facilio"}],["$","meta","1",{"name":"description","content":"AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app."}],["$","meta","2",{"name":"application-name","content":"Facilio"}],["$","link","3",{"rel":"canonical","href":"https://facilio.com/facilio/cmms/completion-validator/"}],["$","meta","4",{"property":"og:title","content":"Work Order Completion Validator · AI photo checks | Facilio"}],["$","meta","5",{"property":"og:description","content":"AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app."}],["$","meta","6",{"property":"og:url","content":"https://facilio.com/facilio/cmms/completion-validator/"}],["$","meta","7",{"property":"og:site_name","content":"Facilio"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://facilio.com/og/cmms.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Work Order Completion Validator · AI photo checks | Facilio"}],["$","meta","15",{"name":"twitter:description","content":"AI checks the before-and-after photos on every work order, scores how complete the job is and writes what it sees, on web and in the technician app."}],["$","meta","16",{"name":"twitter:image","content":"https://facilio.com/og/cmms.jpg"}],["$","link","17",{"rel":"icon","href":"/facilio-website/assets/helpdesk-icon.svg"}],["$","$L35","18",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@36","v":null,"s":"$d"}},"a":"$@37","u":"$@38","b":"R85Idf1QFOA5fQymu4S7k"}
 39:I[42127,["$3","$4","$5","$6","$7","$8","$13","$14"],"Faq"]
 3b:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
 :HL["/facilio-website/_next/static/chunks/27yqobnjldv34.css","style"]
@@ -38,9 +38,9 @@ e:[["children",{"s":"cmms","h":96,"d":{"r":["$","$2","c",{"children":[null,["$",
 :HL["/facilio-website/_next/static/chunks/3qto9_mo6sfqh.css","style"]
 :HL["/facilio-website/_next/static/chunks/2m-4en2p57x14.css","style"]
 :HL["/facilio-website/_next/static/chunks/0gzx2qcoqypbj.css","style"]
-:HL["/facilio-website/_next/static/chunks/3m-qsvw4tg91z.css","style"]
+:HL["/facilio-website/_next/static/chunks/299b4_ohg4oz_.css","style"]
 :HL["/facilio-website/_next/static/chunks/012nqefn7pcg5.css","style"]
-:HL["/facilio-website/_next/static/chunks/0bvzzayk8y66w.css","style"]
+:HL["/facilio-website/_next/static/chunks/2k_4jlfx8ogkb.css","style"]
 17:["$","span",null,{"children":"On the web and in the technician app"}]
 18:["$","li","A score and written remarks",{"children":["$","span",null,{"children":"A score and written remarks"}]}]
 19:["$","section",null,{"className":"sec","aria-labelledby":"fv-tiles-h","children":[["$","div",null,{"className":"fh-head s","children":[["$","h2",null,{"id":"fv-tiles-h","className":"chn-h up","children":["Every photo checked. ",["$","em",null,{"children":"Every job scored."}]]}],["$","p",null,{"className":"chn-p up","style":{"--d":".06s"},"children":"The validator reads the before and after photos the way a supervisor would, on every work order and task, not only the ones someone has time to open."}]]}],["$","ul",null,{"className":"fv-tiles up","children":[["$","li","Before and after, side by side",{"style":{"--d":"0.00s"},"children":[["$","div",null,{"className":"fv-tile fit-wide","style":{"backgroundImage":"url(/facilio-website/assets/cards/wash-blue.webp)"},"children":["$","img",null,{"src":"/facilio-website/assets/facilio/cv-beforeafter.webp","srcSet":"/facilio-website/r/assets/facilio/cv-beforeafter-640.webp 640w, /facilio-website/r/assets/facilio/cv-beforeafter-1024.webp 1024w, /facilio-website/r/assets/facilio/cv-beforeafter-1600.webp 1600w, /facilio-website/assets/facilio/cv-beforeafter.webp 1787w","sizes":"100vw","alt":"","width":1787,"height":933,"loading":"lazy"}]}],["$","b",null,{"children":"Before and after, side by side"}],["$","p",null,{"children":"The photos from the work order and its tasks, compared for you."}]]}],["$","li","A completion score on every job",{"style":{"--d":"0.06s"},"children":[["$","div",null,{"className":"fv-tile fit-chip","style":{"backgroundImage":"url(/facilio-website/assets/cards/wash-green.webp)"},"children":["$","img",null,{"src":"/facilio-website/assets/facilio/cv-score.webp","alt":"","width":530,"height":80,"loading":"lazy"}]}],["$","b",null,{"children":"A completion score on every job"}],["$","p",null,{"children":"Each work order and task gets a score and a result, from Completed to Not completed."}]]}],["$","li","Remarks you can read",{"style":{"--d":"0.12s"},"children":[["$","div",null,{"className":"fv-tile fit-card","style":{"backgroundImage":"url(/facilio-website/assets/cards/wash-violet.webp)"},"children":["$","img",null,{"src":"/facilio-website/assets/facilio/cv-remarks.webp","srcSet":"/facilio-website/r/assets/facilio/cv-remarks-640.webp 640w, /facilio-website/assets/facilio/cv-remarks.webp 760w","sizes":"100vw","alt":"","width":760,"height":392,"loading":"lazy"}]}],["$","b",null,{"children":"Remarks you can read"}],["$","p",null,{"children":"The AI writes what it saw in the photos, so every score comes with its reasons."}]]}]]}]]}]
@@ -59,11 +59,11 @@ e:[["children",{"s":"cmms","h":96,"d":{"r":["$","$2","c",{"children":[null,["$",
 26:["$","link","6",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3qto9_mo6sfqh.css","precedence":"next"}]
 27:["$","link","7",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/2m-4en2p57x14.css","precedence":"next"}]
 28:["$","link","8",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/0gzx2qcoqypbj.css","precedence":"next"}]
-29:["$","link","9",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/3m-qsvw4tg91z.css","precedence":"next"}]
+29:["$","link","9",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/299b4_ohg4oz_.css","precedence":"next"}]
 2a:["$","link","10",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/012nqefn7pcg5.css","precedence":"next"}]
-2b:["$","link","11",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/0bvzzayk8y66w.css","precedence":"next"}]
-2c:["$","script","script-0",{"src":"/facilio-website/_next/static/chunks/3v274y35lxhas.js","async":true}]
-2d:["$","script","script-1",{"src":"/facilio-website/_next/static/chunks/00tyys9843700.js","async":true}]
+2b:["$","link","11",{"rel":"stylesheet","href":"/facilio-website/_next/static/chunks/2k_4jlfx8ogkb.css","precedence":"next"}]
+2c:["$","script","script-0",{"src":"/facilio-website/_next/static/chunks/3tywd342ts_sq.js","async":true}]
+2d:["$","script","script-1",{"src":"/facilio-website/_next/static/chunks/0y2z3ftphmn3n.js","async":true}]
 2e:["$","$L3b",null,{"children":["$","$34",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
 38:true
 d:300
