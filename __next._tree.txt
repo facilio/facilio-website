@@ -16,7 +16,7 @@
 :HL["/facilio-website/assets/brand/facilio-logo-white.svg","image"]
 :HL["/facilio-website/assets/hero/facilio-lobby.webp","image",{"imageSrcSet":"/facilio-website/r/assets/hero/facilio-lobby-640.webp 640w, /facilio-website/r/assets/hero/facilio-lobby-1024.webp 1024w, /facilio-website/r/assets/hero/facilio-lobby-1600.webp 1600w, /facilio-website/assets/hero/facilio-lobby.webp 2400w","imageSizes":"100vw","fetchPriority":"high"}]
 :HL["/facilio-website/assets/customers/logos/britishland.webp","image"]
-:HL["/facilio-website/assets/customers/logos/charterhall.webp","image"]
+:HL["/facilio-website/assets/customers/logos/charterhall.webp","image",{"imageSrcSet":"/facilio-website/r/assets/customers/logos/charterhall-160.webp 160w, /facilio-website/assets/customers/logos/charterhall.webp 248w","imageSizes":"112px"}]
 :HL["/facilio-website/assets/customers/logos/investa.webp","image"]
 :HL["/facilio-website/assets/customers/logos/bgre.webp","image"]
 :HL["/facilio-website/assets/customers/logos/dubaiholding.webp","image"]
@@ -28,4 +28,4 @@
 :HL["/facilio-website/assets/customers/logos/engiecofelyservices.webp","image"]
 :HL["/facilio-website/assets/customers/logos/musanadah.webp","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"lse6WTeyGxR9zyrAY3GFX","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"29F_RNfoyP6Z1HQzOiIQb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
