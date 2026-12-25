@@ -66,6 +66,7 @@
 
 ## Resources
 
+- [All resources](https://facilio.com/resources/)
 - [Templates & Checklists](https://facilio.com/templates/)
 - [Ebooks & Guides](https://facilio.com/ebooks/)
 - [Guide to Operational Efficiency](https://facilio.com/guide/)
@@ -73,6 +74,12 @@
 - [Webinars](https://facilio.com/webinar/)
 - [Video library](https://facilio.com/video-library/)
 - [Product Walkthroughs](https://facilio.com/walkthrough-library/)
+- [CMMS ROI Calculator](https://facilio.com/resources/cmms-roi-calculator/)
+- [FutureProof FM Community](https://facilio.com/futureproof-fm-community/)
+- [FM Job Board](https://facilio.com/futureproof-fm-community/jobs/)
+- [Property Management Resources for Middle East](https://facilio.com/futureproof/property-management-resources-for-middle-east/)
+- [Property Management Resources for the United States](https://facilio.com/futureproof/property-management-resources-for-north-america/)
+- [Balancing Hygiene and Business Continuity](https://facilio.com/futureproof/rebuilding-real-estate-operations-covid19-nihal-nasr/)
 
 ## Templates
 
@@ -439,6 +446,8 @@
 
 - [Privacy Policy](https://facilio.com/privacy-policy/)
 - [Cookie Policy](https://facilio.com/cookie-policy/)
+- [GDPR](https://facilio.com/gdpr-compliance/)
+- [Sub-processors](https://facilio.com/privacy/sub-processors/)
 - [Terms of Use](https://facilio.com/terms-of-service/)
 
 ## Connected CMMS
