@@ -69,8 +69,10 @@
 - [Templates & Checklists](https://facilio.com/templates/)
 - [Ebooks & Guides](https://facilio.com/ebooks/)
 - [Guide to Operational Efficiency](https://facilio.com/guide/)
+- [Compare Facilio](https://facilio.com/compare/)
 - [Webinars](https://facilio.com/webinar/)
 - [Video library](https://facilio.com/video-library/)
+- [Product Walkthroughs](https://facilio.com/walkthrough-library/)
 
 ## Templates
 
@@ -222,6 +224,40 @@
 - [Centrally manage maintenance and sustainability across the portfolio](https://facilio.com/guide/portfolio-wide/)
 - [FDD Evaluation guide](https://facilio.com/guide/fdd-evaluation-guide/)
 - [Rise of Real-Time Facilities](https://facilio.com/resources/infographic/rise-of-real-time-facilities/)
+
+## Comparisons
+
+- [Accruent vs Facilio](https://facilio.com/compare/accruent-vs-facilio/)
+- [Azzier vs Facilio](https://facilio.com/compare/azzier-vs-facilio/)
+- [Brightly vs Facilio](https://facilio.com/compare/brightly-vs-facilio/)
+- [Click Maint vs Facilio](https://facilio.com/compare/click-maint-vs-facilio/)
+- [Coast vs Facilio](https://facilio.com/compare/coast-vs-facilio/)
+- [Concerto vs Facilio](https://facilio.com/compare/concerto-vs-facilio/)
+- [Corrigo vs Facilio](https://facilio.com/compare/corrigo-vs-facilio/)
+- [eFACiLiTY vs Facilio](https://facilio.com/compare/efacility-vs-facilio/)
+- [eMaint vs Facilio](https://facilio.com/compare/emaint-vs-facilio/)
+- [Eptura Asset vs Facilio](https://facilio.com/compare/eptura-asset-vs-facilio/)
+- [Fiix vs Facilio](https://facilio.com/compare/fiix-vs-facilio/)
+- [FMX vs Facilio](https://facilio.com/compare/fmx-vs-facilio/)
+- [Fracttal One vs Facilio](https://facilio.com/compare/fracttal-one-vs-facilio/)
+- [FSI vs Facilio](https://facilio.com/compare/fsi-vs-facilio/)
+- [FTMaintenance vs Facilio](https://facilio.com/compare/ftmaintenance-vs-facilio/)
+- [IFS Ultimo vs Facilio](https://facilio.com/compare/ifs-ultimo-vs-facilio/)
+- [Infraspeak vs Facilio](https://facilio.com/compare/infraspeak-vs-facilio/)
+- [Joblogic vs Facilio](https://facilio.com/compare/joblogic-vs-facilio/)
+- [Limble vs Facilio](https://facilio.com/compare/limble-vs-facilio/)
+- [Mainsim vs Facilio](https://facilio.com/compare/mainsim-vs-facilio/)
+- [MaintainX vs Facilio](https://facilio.com/compare/maintainx-vs-facilio/)
+- [Maintenance Care vs Facilio](https://facilio.com/compare/maintenance-care-vs-facilio/)
+- [ManWinWin vs Facilio](https://facilio.com/compare/manwinwin-vs-facilio/)
+- [IBM Maximo vs Facilio](https://facilio.com/compare/maximo-vs-facilio/)
+- [MPACT CMMS vs Facilio](https://facilio.com/compare/mpact-cmms-vs-facilio/)
+- [MRI Software vs Facilio](https://facilio.com/compare/mrisoftware-vs-facilio/)
+- [Nuvolo vs Facilio](https://facilio.com/compare/nuvolo-vs-facilio/)
+- [Planon vs Facilio](https://facilio.com/compare/planon-vs-facilio/)
+- [Redlist CMMS vs Facilio](https://facilio.com/compare/redlist-vs-facilio/)
+- [ServiceChannel vs Facilio](https://facilio.com/compare/servicechannel-vs-facilio/)
+- [Shire CMMS vs Facilio](https://facilio.com/compare/shire-cmms-vs-facilio/)
 
 ## Webinars
 

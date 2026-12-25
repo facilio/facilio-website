@@ -25,4 +25,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"solution","t":"d","k":"qrcode-asset-tracking-software","s":["atom-ai-assistants","cmms-software","connected-buildings","connected-refrigeration","energy-analytics","energy-management-software","energy-optimization","enterprise-asset-management-software","fault-detection-diagnostics","field-service-management-software","inspection-management-software","mobile-cmms-app","parts-inventory-management-software","preventive-maintenance-software","refrigerant-leak-compliance","refrigeration-compliance","refrigeration-monitoring","refrigeration-optimization","service-request-software","vendor-management-software","visitor-management-software","work-order-software","workplace-management-software"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"product","h":131136,"c":"$Q2"}]]
-0:{"b":"29F_RNfoyP6Z1HQzOiIQb","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"rfGqGnynxA_qC_joTUcQ2","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
