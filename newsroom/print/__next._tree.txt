@@ -9,11 +9,11 @@
 :HL["/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","style"]
 :HL["/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","style"]
 :HL["/facilio-website/assets/brand/facilio-logo-white.svg","image"]
-:HL["/facilio-website/assets/newsroom/print/cw-saudi-arabia.webp","image"]
-:HL["/facilio-website/assets/newsroom/print/icd-brookfield.webp","image"]
-:HL["/facilio-website/assets/newsroom/print/iteration.webp","image"]
-:HL["/facilio-website/assets/newsroom/print/enterprise-scale-software-platforms.webp","image"]
+:HL["/facilio-website/assets/newsroom/print/cw-saudi-arabia.webp","image",{"imageSrcSet":"/facilio-website/r/assets/newsroom/print/cw-saudi-arabia-640.webp 640w, /facilio-website/r/assets/newsroom/print/cw-saudi-arabia-1024.webp 1024w, /facilio-website/assets/newsroom/print/cw-saudi-arabia.webp 1400w","imageSizes":"(max-width: 600px) 50vw, 25vw"}]
+:HL["/facilio-website/assets/newsroom/print/icd-brookfield.webp","image",{"imageSrcSet":"/facilio-website/r/assets/newsroom/print/icd-brookfield-640.webp 640w, /facilio-website/r/assets/newsroom/print/icd-brookfield-1024.webp 1024w, /facilio-website/assets/newsroom/print/icd-brookfield.webp 1400w","imageSizes":"(max-width: 600px) 50vw, 25vw"}]
+:HL["/facilio-website/assets/newsroom/print/iteration.webp","image",{"imageSrcSet":"/facilio-website/r/assets/newsroom/print/iteration-640.webp 640w, /facilio-website/r/assets/newsroom/print/iteration-1024.webp 1024w, /facilio-website/assets/newsroom/print/iteration.webp 1400w","imageSizes":"(max-width: 600px) 50vw, 25vw"}]
+:HL["/facilio-website/assets/newsroom/print/enterprise-scale-software-platforms.webp","image",{"imageSrcSet":"/facilio-website/r/assets/newsroom/print/enterprise-scale-software-platforms-640.webp 640w, /facilio-website/assets/newsroom/print/enterprise-scale-software-platforms.webp 884w","imageSizes":"(max-width: 600px) 50vw, 25vw"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"print","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"newsroom","h":64,"c":"$Q2"}]]
-0:{"b":"NtM3EYkFJn6jJ2IqLAnqL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"8hfunwGksGvW5dCA0Ftqq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

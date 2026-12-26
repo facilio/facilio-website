@@ -14,8 +14,8 @@
 :HL["/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","style"]
 :HL["/facilio-website/assets/brand/facilio-logo-white.svg","image"]
 :HL["/facilio-website/assets/agents/maintenance-planning.webp","image",{"imageSrcSet":"/facilio-website/r/assets/agents/maintenance-planning-640.webp 640w, /facilio-website/r/assets/agents/maintenance-planning-1024.webp 1024w, /facilio-website/r/assets/agents/maintenance-planning-1600.webp 1600w, /facilio-website/assets/agents/maintenance-planning.webp 2560w","imageSizes":"100vw","fetchPriority":"high"}]
-:HL["/facilio-website/assets/ebooks/covers/fdd-evaluation-guide-half.webp","image",{"fetchPriority":"high"}]
+:HL["/facilio-website/assets/ebooks/covers/fdd-evaluation-guide-half.webp","image",{"imageSrcSet":"/facilio-website/r/assets/ebooks/covers/fdd-evaluation-guide-half-160.webp 160w, /facilio-website/r/assets/ebooks/covers/fdd-evaluation-guide-half-320.webp 320w, /facilio-website/r/assets/ebooks/covers/fdd-evaluation-guide-half-640.webp 640w, /facilio-website/assets/ebooks/covers/fdd-evaluation-guide-half.webp 678w","imageSizes":"(max-width: 700px) 60vw, 24rem","fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"fdd-evaluation-guide","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"guide","h":131136,"c":"$Q2"}]]
-0:{"b":"NtM3EYkFJn6jJ2IqLAnqL","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"8hfunwGksGvW5dCA0Ftqq","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

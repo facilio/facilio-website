@@ -22,4 +22,4 @@
 :HL["/facilio-website/assets/futureproof/community/stage.webp","image",{"imageSrcSet":"/facilio-website/r/assets/futureproof/community/stage-640.webp 640w, /facilio-website/r/assets/futureproof/community/stage-1024.webp 1024w, /facilio-website/r/assets/futureproof/community/stage-1600.webp 1600w, /facilio-website/assets/futureproof/community/stage.webp 1920w","imageSizes":"(max-width: 860px) 100vw, 60vw"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"resources","h":64,"c":"$Q2"}]]
-0:{"b":"NtM3EYkFJn6jJ2IqLAnqL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"8hfunwGksGvW5dCA0Ftqq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -10,8 +10,8 @@
 :HL["/facilio-website/_next/static/chunks/3gq_u5kkyh1p3.css","style"]
 :HL["/facilio-website/_next/static/chunks/3ric1ln8flgdd.css","style"]
 :HL["/facilio-website/assets/brand/facilio-logo-white.svg","image"]
-:HL["/facilio-website/assets/newsroom/releases/royal-grammer.webp","image",{"fetchPriority":"high"}]
+:HL["/facilio-website/assets/newsroom/releases/royal-grammer.webp","image",{"imageSrcSet":"/facilio-website/r/assets/newsroom/releases/royal-grammer-640.webp 640w, /facilio-website/r/assets/newsroom/releases/royal-grammer-1024.webp 1024w, /facilio-website/assets/newsroom/releases/royal-grammer.webp 1200w","imageSizes":"(max-width: 960px) 100vw, 65vw","fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"royal-grammar-school-guildford-dubai-selects-facilio","s":["print"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"newsroom","h":131136,"c":"$Q2"}]]
-0:{"b":"NtM3EYkFJn6jJ2IqLAnqL","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"8hfunwGksGvW5dCA0Ftqq","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
